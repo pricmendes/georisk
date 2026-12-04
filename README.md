@@ -25,4 +25,6 @@ A ausência de cruzamentos nas bases processadas é insuficiente para atestar a 
 
 ## Autoria
 
-[Priscila Mendes Cardoso](https://github.com/pricmendes)
+[Priscila Mendes Cardoso no LinkedIn](https://www.linkedin.com/in/priscila-mendes-sp/)
+
+E-mail: [pricdados@gmail.com](mailto:pricdados@gmail.com)
